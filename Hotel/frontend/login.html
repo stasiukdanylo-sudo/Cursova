@@ -1,35 +1,62 @@
 <!DOCTYPE html>
+
 <html>
 
 <head>
 
     <meta charset="UTF-8">
 
-    <title>Login</title>
+    <title>
+        Login
+    </title>
 
-    <link rel="stylesheet"
-          href="css/style.css">
+    <link
+            rel="stylesheet"
+            href="css/style.css"
+    >
 
 </head>
 
 <body>
 
-<div class="room-card">
+<div class="auth-container">
 
-    <h1>Вхід</h1>
+    <div class="auth-card">
 
-    <input id="email"
-           placeholder="Email">
+        <h1>
 
-    <input id="password"
-           type="password"
-           placeholder="Пароль">
+            Login
 
-    <button onclick="login()">
+        </h1>
 
-        Увійти
+        <input
+                type="email"
+                id="email"
+                placeholder="Email"
+        >
 
-    </button>
+        <input
+                type="password"
+                id="password"
+                placeholder="Password"
+        >
+
+        <button onclick="login()">
+
+            Login
+
+        </button>
+
+        <a
+                class="auth-link"
+                href="register.html"
+        >
+
+            Create account
+
+        </a>
+
+    </div>
 
 </div>
 

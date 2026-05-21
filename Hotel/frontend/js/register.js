@@ -21,18 +21,31 @@ function register() {
             method: "POST",
 
             body:
-                email
+                name
+                + ","
+                + email
                 + ","
                 + password
-                + ","
-                + name
         }
     )
         .then(r => r.json())
+
         .then(data => {
 
-            alert(
-                data.message
-            );
+            if (data.success) {
+
+                alert(
+                    "Account created"
+                );
+
+                location.href =
+                    "login.html";
+
+            } else {
+
+                alert(
+                    data.message
+                );
+            }
         });
 }

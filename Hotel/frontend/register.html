@@ -1,35 +1,72 @@
 <!DOCTYPE html>
+
 <html>
 
 <head>
+
     <meta charset="UTF-8">
-    <title>Register</title>
+
+    <title>
+        Register
+    </title>
+
+    <link
+            rel="stylesheet"
+            href="css/style.css"
+    >
+
 </head>
 
 <body>
 
-<div class="room-card">
+<div class="auth-container">
 
-<h1>Реєстрація</h1>
+    <div class="auth-card">
 
-<input id="name" placeholder="Ім'я">
+        <h1>
 
-<input id="email" placeholder="Email">
+            Create account
 
-<input id="password"
-       type="password"
-       placeholder="Пароль">
+        </h1>
 
+        <input
+                type="text"
+                id="name"
+                placeholder="Your name"
+        >
 
-<button onclick="register()">
+        <input
+                type="email"
+                id="email"
+                placeholder="Email"
+        >
 
-    Зареєструватись
+        <input
+                type="password"
+                id="password"
+                placeholder="Password"
+        >
 
-</button>
+        <button onclick="register()">
 
-<script src="js/register.js"></script>
+            Register
+
+        </button>
+
+        <a
+                class="auth-link"
+                href="login.html"
+        >
+
+            Already have an account?
+
+        </a>
+
+    </div>
 
 </div>
+
+<script src="js/register.js"></script>
 
 </body>
 
