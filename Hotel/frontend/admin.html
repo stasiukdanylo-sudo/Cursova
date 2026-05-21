@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Admin panel</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+<h1>Admin panel</h1>
+
+<button onclick="logout()">
+
+    Logout
+
+</button>
+
+<h2>Add room</h2>
+
+<input id="title"
+       placeholder="Title">
+
+<input id="type"
+       placeholder="Type">
+
+<input id="price"
+       placeholder="Price">
+
+<button onclick="addRoom()">
+
+    Add room
+
+</button>
+
+<hr>
+
+<h2>All rooms</h2>
+
+<div id="rooms">
+
+</div>
+
+<h2>All bookings</h2>
+
+<div id="bookings">
+
+</div>
+
+<script src="js/admin.js"></script>
+
+<script src="js/logout.js"></script>
+
+</body>
+
+</html>
